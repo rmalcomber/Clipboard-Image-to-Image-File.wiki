@@ -6,7 +6,7 @@
 
 ### Future ideas
 * ~~Stopping the clearing of the image from the clipboard after save.~~
-* Option of the image format
+* ~~Option of the image format~~
 * Interface to plug in image manipulation before save
 * Interface to plug in image manipulation and push back to clipboard
 * ~~**Changing from a timer poll to event driven.**~~
