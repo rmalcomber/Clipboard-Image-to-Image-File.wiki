@@ -1,6 +1,7 @@
 # The latest binaries
-x86 - [Click Here](http://malcomber.com/ClipboardImageToFile/ClipboardImageToFile_x86.exe)
-x64 - [Click Here](http://malcomber.com/ClipboardImageToFile/ClipboardImageToFile_x64.exe)
+[x86 Executable](http://malcomber.com/ClipboardImageToFile/ClipboardImageToFile_x86.exe)
+
+[x64 Executable](http://malcomber.com/ClipboardImageToFile/ClipboardImageToFile_x64.exe)
 ### Advice
 ~~It is **NOT** reccomended to set the poll amount lower than 100 milliseconds. Remember 100 miliseconds is a tenth of a second.~~
 
