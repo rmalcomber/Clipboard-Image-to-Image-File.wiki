@@ -6,10 +6,10 @@ When ever you print screen, use Snippet tool or any time you save an image to yo
 By right clicking the copy icon ![Copy Icon](http://i.imgur.com/OaSCxeR.png) you can select settings to get to the settings. 
 
 * Export Location - Using the browse button you can select a location where you want to save your images. 
-* Poll Amount - This is the time (milliseconds) it takes to check your clipboard for images.
-* Disable / Enable - This is whether the services is running or not. 
-* Update Settings - When you chang the export location or poll amount, you will need to press the Update Settings button for the changes to take effect.
+* ~~Poll Amount - This is the time (milliseconds) it takes to check your clipboard for images.~~
+* ~~Disable / Enable - This is whether the services is running or not. ~~
+* Update Settings - When you chang the export location ~~or poll amount~~, you will need to press the Update Settings button for the changes to take effect.
 
-> There is a status indeicator at the bottom of the settings, as well as the right click menu on the icon and the icon's tooltip.
+> ~~There is a status indeicator at the bottom of the settings, as well as the right click menu on the icon and the icon's tooltip.~~
 
  
