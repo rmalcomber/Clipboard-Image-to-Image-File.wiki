@@ -12,10 +12,4 @@ By right clicking the copy icon ![Copy Icon](http://i.imgur.com/OaSCxeR.png) you
 
 > There is a status indeicator at the bottom of the settings, as well as the right click menu on the icon and the icon's tooltip.
 
-### Advice
-It is **NOT** reccomended to set the poll amount lower than 100 milliseconds. Remember 100 miliseconds is a tenth of a second. 
-
-When the image is taken from the clipboard, the clipboard is clear. If you need to copy and paste and image you will need to disable the service. 
-
-### Future ideas
-* Stopping the clearing of the image from the clipboard after save. 
+ 
